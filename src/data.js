@@ -37,7 +37,7 @@ export const JOBS = [
     id: "spec",
     tab: "Specialist Programmer",
     role: "Specialist Programmer, Infosys",
-    when: "June 2025 – Present",
+    when: "",
     pts: [
       "Develop and enhance enterprise applications using Java, Spring Boot, Angular and REST APIs for a platform serving more than 100,000 users.",
       "Designed a Welcome Letter processing solution handling approximately 20,000 letters daily, splitting large ZIP archives into manageable packages.",
@@ -50,7 +50,7 @@ export const JOBS = [
     id: "int",
     tab: "Power Intern",
     role: "Power Intern, Infosys",
-    when: "January 2025 – May 2025",
+    when: "",
     pts: [
       "Completed hands-on training in Java, Spring Boot, React.js and TypeScript, with a focus on full-stack development.",
       "Developed a Tenant Management Application using Spring Boot and Angular, enabling CRUD operations on large JSON-based tenant datasets.",
